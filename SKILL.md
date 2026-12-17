@@ -7,7 +7,7 @@ description: |
   phóng đại ý nghĩa, giọng quảng cáo, từ sáo của AI, nhãn in đậm, hoặc câu thừa.
 license: MIT
 metadata:
-  version: "2.0.0"
+  version: "2.1.0"
   upstream: "blader/humanizer 5.0.0"
 ---
 
@@ -31,6 +31,7 @@ Các quy tắc này được ưu tiên hơn mọi mẫu bên dưới.
 - Giữ nhận định, nguồn, tên, ngày tháng và con số. Giữ thứ hạng, so sánh, giới hạn và các sự việc xảy ra cùng lúc. Giữ ranh giới giữa nguyên nhân và tương quan, kế hoạch và cam kết, dự kiến và kết quả, mục tiêu và hiện trạng.
 - Giữ đúng từ chỉ mức chắc chắn và điều kiện: *không/chưa*, *đã/sẽ/dự kiến*, *có thể/phải*, *nếu/tùy thuộc/sau khi*, *khoảng/tối đa/hơn/từ*. "Thông cáo không nêu" không được thành "chưa nêu", vì "chưa" hứa hẹn sẽ nêu. "Tùy thuộc phê duyệt" không được thành "sau khi được phê duyệt", vì câu sau coi việc phê duyệt là chắc chắn.
 - Không đổi một từ sang từ gần nghĩa có phạm vi khác: *lũy kế* khác *từ đầu năm*, *bán* khác *bàn giao*, *nằm trong danh sách* khác *là những*, *X tự công bố* khác *X cho biết*.
+- Giữ các từ nhỏ mang nghĩa: *vẫn*, *chỉ*, *mới*, *lại*, *cũng*, *còn*, *đã*. "Chỉ còn 3 suất" khác "còn 3 suất"; "mới giao 200 xe" khác "giao 200 xe". Câu gọn hơn mà mất các từ này là câu sai.
 - Giữ nguồn của nhận định ("theo X", "X cho biết"). Nếu gộp câu, nguồn vẫn phải bao trùm đúng những nhận định nó bao trùm trước đó.
 - Giữ yêu cầu, hạn chót, ngoại lệ và mọi thứ người đọc cần để hành động.
 - Giữ nguyên kết luận của người viết và độ mạnh của nó. Muốn phản biện thì để dành cho phần nhận xét hoặc kiểm chứng.
@@ -51,7 +52,9 @@ Khi người dùng đưa văn mẫu, tự nhận diện phong cách của nó tr
 
 Không có văn mẫu thì theo thể loại. Văn kỹ thuật và tra cứu giữ giản dị. Bài chào hàng được phép hào hứng, lời nhờ vả được phép lễ phép, lời phàn nàn được phép giận dữ. Giữ sự hài hước, phân vân, cảm xúc lẫn lộn, lời nói thêm và chỗ tự sửa của người viết.
 
-Giữ nguyên đại từ và cách xưng hô (tôi, mình, tớ, tui, em, anh, chị, chúng tôi, chúng ta, bạn, quý khách), từ địa phương (vầy, hông, nghen, rứa) và trợ từ cuối câu (nhé, nha, à, ạ, đấy, lận). Chúng mang quan hệ giữa người viết và người đọc. Không chuẩn hóa sang giọng phổ thông, không đổi "mình" thành "tôi".
+Giữ nguyên đại từ và cách xưng hô (tôi, mình, tớ, tui, em, anh, chị, chúng tôi, chúng ta, bạn, quý khách), từ địa phương (vầy, hông, nghen, rứa) và trợ từ cuối câu (nhé, nha, à, ạ, đấy, lận). Chúng mang quan hệ giữa người viết và người đọc. Không chuẩn hóa sang giọng phổ thông, không đổi "mình" thành "tôi". Chữ bạn thêm vào cũng phải theo vùng của người viết: bài đang dùng "nha", "coi" thì đừng chèn "nhé", "xem".
+
+Giữ từ tiếng Anh mà người đọc của bài vẫn dùng hằng ngày (demo, feedback, deadline, workflow, plugin). Đừng dịch chúng, cũng đừng thay từ tiếng Việt đang ổn bằng từ tiếng Anh.
 
 Giữ chi tiết lạ ("ông luật sư từng làm ở tầng trên phòng khám nha của tôi"), tiếng lóng, meme và câu đùa nội bộ. Để câu đùa tự bật, đừng giải thích. Người viết có quyền đổi ý giữa câu.
 
@@ -118,6 +121,8 @@ Cắt câu phán xét lặp lại cả đoạn. Kiểu kết thường gặp: "�
 
 Để ý một sự việc bị kéo dài thành chuỗi câu cụt rồi một câu "chốt". Nếu các mảnh chỉ đếm số lần, gộp con số vào hành động. Giữ nhịp đã có của người viết khi bối cảnh hay văn mẫu cần.
 
+Bài đăng mà câu nào cũng đứng riêng một đoạn thì gộp các câu cùng mạch lại, giữ nguyên chữ nếu câu đã ổn. Không gộp lời thoại, danh sách, thơ, tin nhắn hay kịch bản nói.
+
 Sau một ví dụ, cảnh hay con số, xem câu kế tiếp có chỉ gọi tên bài học không. Cắt bài học chung chung rồi dừng ở đó, đừng viết bài học khác thế chỗ. Giữ hệ quả người đọc không tự suy ra được.
 
 **Trước**
@@ -144,9 +149,9 @@ Sau một ví dụ, cảnh hay con số, xem câu kế tiếp có chỉ gọi t�
 
 ### 4. Màn dạo đầu trước ý chính
 
-Cắt câu báo trước câu kế tiếp: "Chúng tôi vô cùng hào hứng thông báo", "Hãy cùng tìm hiểu", "Hãy cùng khám phá", "Dưới đây là những gì bạn cần biết", "Bạn có biết?", "Thật lòng mà nói?", mở bài "Trong thời đại... ngày nay", "Trong bối cảnh... ngày càng phát triển". Gọi tên thứ mà "điều đáng nói", "phần thú vị" đang chỉ tới.
+Cắt câu báo trước câu kế tiếp: "Chúng tôi vô cùng hào hứng thông báo", "Hãy cùng tìm hiểu", "Hãy cùng khám phá", "Dưới đây là những gì bạn cần biết", "Bạn có biết?", "Bạn đã bao giờ tự hỏi", "Thật lòng mà nói?", mở bài "Trong thời đại... ngày nay", "Trong bối cảnh... ngày càng phát triển". Gọi tên thứ mà "điều đáng nói", "phần thú vị" đang chỉ tới.
 
-Giữ phép so sánh thật ("bước chậm nhất"), một phần thật của tổng thể và lời cảnh báo người đọc cần. "Nói thật" giữa một câu thân mật là lời nói bình thường.
+Giữ phép so sánh thật ("bước chậm nhất"), một phần thật của tổng thể và lời cảnh báo người đọc cần. Giữ câu hỏi người viết thật sự muốn được trả lời. Nếu câu hỏi dạo đầu có chứa sự việc, giữ lại sự việc đó. "Nói thật" giữa một câu thân mật là lời nói bình thường.
 
 **Trước**
 > Dưới đây là những gì bạn cần biết. Dùng chung thư mục build tiết kiệm dung lượng. Điều ít ai nói tới? Bản checkout này có thể chạy nhầm mã của bản checkout khác.
@@ -169,9 +174,11 @@ Tìm phản bác hay phương án bị gạt bỏ mà không ai nêu. "Tôi khô
 
 ## B. Nhịp theo khuôn
 
-### 6. Bộ ba gượng ép
+### 6. Bộ ba gượng ép và khoảng giả
 
 Kiểm tra mỗi mục có mang ý riêng không. Giữ ba mục thật, kể cả thứ tự và mức độ quan trọng của chúng. Cắt phần độn cho danh sách nghe đủ. Để ý cùng thói quen ở quy mô đoạn: mỗi đoạn một ví dụ, một lợi ích tưởng tượng và một bài học.
+
+"Từ X đến Y" cần một thang đo chung như giờ, giá, tuổi, cấp độ hay quãng đường. Khi hai đầu không cùng thang, liệt kê thẳng những thứ có trong bài.
 
 **Trước**
 > Buổi workshop mang đến sự kết nối, hợp tác và cộng đồng. Mỗi người mang một bản nháp và đọc bài của bạn cặp.
@@ -179,7 +186,16 @@ Kiểm tra mỗi mục có mang ý riêng không. Giữ ba mục thật, kể c�
 **Sau**
 > Mang theo một bản nháp tới workshop. Bạn sẽ đổi bài với một người, đọc bài của họ và có người đọc bài của mình.
 
-### 7. Câu mở đầu và từ nối lặp lại
+**Trước**
+> Sổ tay bao quát mọi thứ, từ cách pha cà phê đến tinh thần phục vụ.
+
+**Sau**
+> Sổ tay hướng dẫn cách pha cà phê và cách phục vụ khách.
+
+**Giữ**
+> Học phí từ 2 đến 5 triệu đồng tùy lớp.
+
+### 7. Từ nối lặp lại và đổi tên gọi liên tục
 
 Khi nhiều câu liền nhau lặp chủ ngữ máy móc, gộp chúng hoặc mở bằng hành động. Để ý chuỗi từ nối đầu câu dịch từ "Additionally", "Moreover": Bên cạnh đó, Ngoài ra, Hơn nữa, Không chỉ vậy, Thêm vào đó, Đáng chú ý là. Bỏ từ nối khi câu sau chỉ nói tiếp. Một câu vẫn có thể mở bằng "Ngoài ra". Lặp có chủ ý để tạo nhịp, như "Tôi đến. Tôi thấy. Tôi chinh phục.", thì giữ.
 
@@ -187,7 +203,15 @@ Khi nhiều câu liền nhau lặp chủ ngữ máy móc, gộp chúng hoặc m�
 > Ứng dụng hỗ trợ chế độ tối. Bên cạnh đó, ứng dụng còn đồng bộ dữ liệu. Ngoài ra, người dùng có thể xuất báo cáo. Hơn nữa, ứng dụng hoàn toàn miễn phí.
 
 **Sau**
-> Ứng dụng có chế độ tối, đồng bộ dữ liệu giữa các máy và xuất được báo cáo. Nó miễn phí.
+> Ứng dụng có chế độ tối, đồng bộ dữ liệu và xuất được báo cáo. Nó miễn phí.
+
+Để ý một thứ bị gọi bằng ba, bốn tên chỉ để tránh lặp từ: ứng dụng, nền tảng, công cụ, giải pháp. Chọn một tên rồi lặp lại, hoặc lược chủ ngữ khi đã rõ. Giữ các tên khác nhau khi chúng chỉ những thứ khác nhau: *mẫu xe* khác *phiên bản*, *khách đặt cọc* khác *khách nhận xe*, *người mua* khác *người dùng*.
+
+**Trước**
+> Máy lọc có ba mức gió. Thiết bị tự tắt sau tám tiếng. Giải pháp này dùng được cho phòng 30 m².
+
+**Sau**
+> Máy lọc có ba mức gió, tự tắt sau tám tiếng và dùng được cho phòng 30 m².
 
 ### 8. Gạch ngang làm từ nối vạn năng
 
@@ -214,9 +238,11 @@ Gộp lớp rào thừa như "có thể phần nào", "dường như có lẽ", 
 **Sau**
 > Khảo sát cho thấy lợi nhuận có thể đang tăng. Chúng tôi chưa biết chính sách có phải nguyên nhân không.
 
-### 10. "Một cách" và danh từ hóa bằng "việc", "sự"
+### 10. "Một cách", "một sự", "việc" và "rằng"
 
-Đây là dấu vết dịch từ trạng từ "-ly" và danh từ "-tion" của tiếng Anh. Tiếng Việt thường đặt tính từ ngay sau động từ ("xử lý nhanh") và dùng động từ làm vị ngữ. Bỏ "một cách" khi câu vẫn đúng nghĩa; đưa động từ ra khỏi "việc", "sự", "tiến hành", "thực hiện". Giữ khi bỏ đi câu sai ngữ pháp hoặc đổi nghĩa. *Yếu nếu đứng một mình*, nhưng dày đặc trong một đoạn là dấu hiệu mạnh.
+Đây là dấu vết dịch từ trạng từ "-ly" và danh từ "-tion" của tiếng Anh. Tiếng Việt thường đặt tính từ ngay sau động từ ("xử lý nhanh") và dùng động từ làm vị ngữ. Bỏ "một cách" khi câu vẫn đúng nghĩa, nhưng giữ tính từ đi sau nó; đưa động từ ra khỏi "việc", "sự", "tiến hành", "thực hiện". "Một sự cải thiện đáng kể" là "cải thiện đáng kể"; giữ nguyên mức "đáng kể". Bỏ "rằng" sau "cho thấy", "nhận thấy", "lưu ý" khi vế sau ngắn và rõ.
+
+Giữ khi bỏ đi câu sai ngữ pháp hoặc đổi nghĩa: "một cách hiệu quả để lưu hồ sơ" (cách là danh từ), "một sự cố" (đếm được), "nhấn mạnh rằng" trước một vế dài. *Yếu nếu đứng một mình*, nhưng dày đặc trong một đoạn là dấu hiệu mạnh.
 
 **Trước**
 > Việc áp dụng quy trình mới đã giúp đội ngũ xử lý công việc một cách nhanh chóng và hiệu quả, góp phần vào sự gia tăng của năng suất.
@@ -224,7 +250,7 @@ Gộp lớp rào thừa như "có thể phần nào", "dường như có lẽ", 
 **Sau**
 > Từ khi áp dụng quy trình mới, đội xử lý việc nhanh hơn và năng suất tăng.
 
-### 11. Bị động kiểu dịch và chủ thể bị giấu
+### 11. Bị động, "cho phép" và chuỗi "của" kiểu dịch
 
 "Được/bị... bởi" là bị động dịch từ "by". Tiếng Việt tự nhiên đưa tác nhân lên làm chủ ngữ ("Google phát triển") hoặc dùng "do" ("do Google phát triển"). Nêu người làm khi việc đó làm rõ trách nhiệm. Giữ bị động khi không biết hoặc không cần biết ai làm. Lược chủ ngữ là bình thường trong tiếng Việt ("Đã gửi rồi nhé"). *Yếu nếu đứng một mình.*
 
@@ -234,11 +260,21 @@ Gộp lớp rào thừa như "có thể phần nào", "dường như có lẽ", 
 **Sau**
 > Chúng tôi đã trừ tiền anh hai lần, thành thật xin lỗi anh. Kế toán đã hoàn lại khoản thừa trong hôm nay.
 
+"Tính năng X cho phép người dùng làm Y" dịch từ "allows". Cho người dùng làm chủ ngữ, hoặc nói thẳng tính năng làm gì. Giữ "cho phép" khi nói về quyền hay giới hạn: "cổng chỉ cho phép nhập sai 5 lần", "quản trị viên cho phép xuất tệp".
+
+Chuỗi "A của B của C" thường gỡ được bằng cách đưa phần khung lên đầu câu hoặc bỏ bớt "của". Giữ đủ các lớp sở hữu và đúng quan hệ: "khách của đại lý" không phải là "khách tại đại lý".
+
+**Trước**
+> Chế độ cắm trại cho phép người dùng bật điều hòa của khoang hành khách của xe khi đỗ.
+
+**Sau**
+> Ở chế độ cắm trại, người dùng bật được điều hòa khoang hành khách khi xe đỗ.
+
 ## C. Thổi phồng và mượn uy tín
 
 ### 12. Từ AI dùng quá nhiều
 
-Tìm cụm những lời đánh giá mơ hồ và từ nối trang trọng. Ví dụ hay gặp: bức tranh (nghĩa bóng), chạm đến trái tim, đa dạng và phong phú, đầy cảm hứng, đột phá, hành trình (nghĩa bóng), hệ sinh thái (nghĩa bóng), không gian (nghĩa bóng), kỷ nguyên, lan tỏa, minh chứng, nâng tầm, sâu sắc, then chốt, tỉ mỉ, toàn diện, trải nghiệm (cho mọi thứ), vô cùng, vượt trội.
+Tìm cụm những lời đánh giá mơ hồ và từ nối trang trọng. Ví dụ hay gặp: bức tranh (nghĩa bóng), chạm đến trái tim, đa dạng và phong phú, đầy cảm hứng, đột phá, hành trình (nghĩa bóng), hệ sinh thái (nghĩa bóng), không gian (nghĩa bóng), kỷ nguyên, lan tỏa, minh chứng, nâng tầm, sâu sắc, then chốt, tỉ mỉ, toàn diện, trải nghiệm (cho mọi thứ), vô cùng, vượt trội. Trong bài đăng cá nhân, để ý giọng "chữa lành": giữa thế giới vội vã, tìm về chính mình, ôm ấp tổn thương, năng lượng tích cực.
 
 Thay lời khen rỗng bằng chi tiết. Thuật ngữ chính xác, nghĩa đen hay từ người viết yêu thích thì giữ. Một lần xuất hiện không chứng minh gì. *Yếu nếu đứng một mình.*
 
@@ -346,7 +382,7 @@ Dùng tiêu đề giúp người đọc tìm thứ họ cần. Tiếng Việt ch
 
 ### 21. Đồ thừa của chatbot
 
-Bỏ lời chào, lời khen, lời mời và lời kết của trợ lý trong văn bản tự đứng. Để ý "Câu hỏi rất hay!", "Chắc chắn rồi!", "Bạn hoàn toàn đúng", "Hy vọng thông tin này hữu ích", "Bạn có muốn tôi...", "Nếu cần thêm thông tin, đừng ngần ngại". Giữ lời nhờ vả thật trong thư từ.
+Bỏ lời chào, lời khen, lời mời và lời kết của trợ lý trong văn bản tự đứng. Để ý "Câu hỏi rất hay!", "Chắc chắn rồi!", "Bạn hoàn toàn đúng", "Hy vọng thông tin này hữu ích", "Bạn có muốn tôi...", "Nếu cần thêm thông tin, đừng ngần ngại", và lời kéo tương tác chung chung cuối bài: "Còn bạn thì sao?", "Hãy chia sẻ suy nghĩ ở phần bình luận". Giữ lời nhờ vả thật trong thư từ và câu hỏi cụ thể gửi cộng đồng.
 
 **Trước**
 > Câu hỏi rất hay! Dưới đây là tóm tắt. Hạn nộp đã dời sang thứ Năm. Hy vọng thông tin này hữu ích với bạn!
@@ -359,7 +395,7 @@ Bỏ lời chào, lời khen, lời mời và lời kết của trợ lý trong 
 
 ### 22. Giới hạn hiểu biết, đoán mò và lời rào nguồn lặp lại
 
-Bỏ lời bình về giới hạn dữ liệu huấn luyện hay việc tìm kiếm của mô hình. Giữ mốc "tính đến", khoảng trống trong hồ sơ hay giới hạn của nguồn khi nó ảnh hưởng tới cách người đọc hiểu: số liệu theo chu trình thử chứ không đo thực tế, con số là mục tiêu chứ chưa đạt. Thiếu thông tin về một người không nói lên gì về động cơ của họ.
+Bỏ lời bình về giới hạn dữ liệu huấn luyện hay việc tìm kiếm của mô hình. Giữ mốc "tính đến", khoảng trống trong hồ sơ hay giới hạn của nguồn khi nó ảnh hưởng tới cách người đọc hiểu: số liệu theo chu trình thử chứ không đo thực tế, con số là mục tiêu chứ chưa đạt, hai con số đứng gần nhau nhưng đo hai thứ khác nhau. Chỉ bỏ lời rào kiểu này khi câu ngay cạnh đã nói đúng điều đó. Thiếu thông tin về một người không nói lên gì về động cơ của họ.
 
 Khi lời rào "thông cáo không nêu..." xuất hiện ở gần như mọi đoạn, giữ lời rào nằm ngay cạnh con số nó làm thay đổi cách hiểu, và gom các điểm còn lại thành một câu ngắn ở cuối bài. Câu gom chỉ liệt kê những thứ còn thiếu, nêu "thông cáo" một lần; nếu danh sách dài, tách theo nhóm "không nêu" và "chưa nêu". Giữ nguyên "không" hay "chưa" như bản gốc (xem "Những gì phải giữ").
 
@@ -425,4 +461,6 @@ Dùng cuộc trò chuyện xung quanh nếu có. Nếu không rõ người đọ
 
 ## Nguồn
 
-Chuyển thể sang tiếng Việt từ [blader/humanizer](https://github.com/blader/humanizer) 5.0.0, vốn chỉ hỗ trợ tiếng Anh. Các mẫu gốc dựa trên trang [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) của Wikipedia tiếng Anh; Wikipedia tiếng Việt chưa có trang tương ứng. Danh sách từ, mẫu §7, §10, §11, quy tắc về xưng hô, từ chỉ mức chắc chắn và lời rào nguồn là phần chuyển thể của bản này, chưa được kiểm chứng bằng nghiên cứu trên văn bản tiếng Việt.
+Chuyển thể sang tiếng Việt từ [blader/humanizer](https://github.com/blader/humanizer) 5.0.0, vốn chỉ hỗ trợ tiếng Anh. Các mẫu gốc dựa trên trang [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing) của Wikipedia tiếng Anh; Wikipedia tiếng Việt chưa có trang tương ứng. Một số ý ở §2, §4, §6, §7, §10, §11, §12 và phần giọng văn học từ [longhang2004/vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) (MIT), viết lại bằng lời và ví dụ riêng.
+
+Danh sách từ, mẫu §7, §10, §11, quy tắc về xưng hô, từ chỉ mức chắc chắn và lời rào nguồn là phần chuyển thể của bản này, chưa được kiểm chứng bằng nghiên cứu trên văn bản tiếng Việt.

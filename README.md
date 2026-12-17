@@ -34,7 +34,7 @@ Mặc định skill chỉ trả về bản đã sửa. Muốn xem giải thích 
 | Nhóm | Mẫu |
 |---|---|
 | A. Dàn dựng thay vì nói thẳng | 1 Không phải X mà là Y · 2 Câu chốt một dòng · 3 Câu nghe có vẻ sâu sắc · 4 Màn dạo đầu · 5 Cãi với người không tồn tại |
-| B. Nhịp theo khuôn | 6 Bộ ba gượng ép · 7 Câu mở đầu và từ nối lặp lại · 8 Gạch ngang · 9 Rào đón chồng chất · 10 "Một cách", "việc", "sự" · 11 Bị động kiểu dịch |
+| B. Nhịp theo khuôn | 6 Bộ ba gượng ép và khoảng giả · 7 Từ nối lặp lại và đổi tên gọi liên tục · 8 Gạch ngang · 9 Rào đón chồng chất · 10 "Một cách", "một sự", "việc" và "rằng" · 11 Bị động, "cho phép" và chuỗi "của" kiểu dịch |
 | C. Thổi phồng và mượn uy tín | 12 Từ AI dùng quá nhiều · 13 Phóng đại ý nghĩa · 14 Liên hệ mơ hồ · 15 Mệnh đề đuôi khoe chiều sâu · 16 Giọng quảng cáo · 17 Mượn uy tín · 18 Né "là" và "có" |
 | D. Định dạng theo khuôn | 19 In đậm trang trí · 20 Tiêu đề trang trí |
 | E. Đồ thừa | 21 Đồ thừa của chatbot · 22 Giới hạn hiểu biết, đoán mò và rào nguồn lặp lại · 23 Tiêu đề lặp ở câu đầu · 24 Viết về văn bản |
@@ -43,13 +43,17 @@ Mặc định skill chỉ trả về bản đã sửa. Muốn xem giải thích 
 ## Khác với bản gốc
 
 - Bỏ mẫu gạch nối tính từ ghép và mẫu dấu ngoặc kép cong (không áp dụng cho tiếng Việt).
-- Mẫu 10 và 11 viết lại cho dấu vết dịch từ tiếng Anh: "một cách", danh từ hóa bằng "việc"/"sự", bị động với "bởi". Lược chủ ngữ không bị coi là lỗi.
-- Mẫu 7 thêm chuỗi từ nối "Bên cạnh đó... Ngoài ra... Hơn nữa".
+- Mẫu 10 và 11 viết lại cho dấu vết dịch từ tiếng Anh: "một cách", danh từ hóa bằng "việc"/"sự", "rằng" thừa, bị động với "bởi", "tính năng X cho phép người dùng...". Lược chủ ngữ không bị coi là lỗi.
+- Mẫu 6 thêm khoảng giả "từ X đến Y". Mẫu 7 thêm chuỗi từ nối "Bên cạnh đó... Ngoài ra... Hơn nữa" và lỗi đổi tên gọi liên tục.
 - Gạch ngang là dấu hiệu yếu như bản 5.0; luôn giữ cho lời thoại, khoảng số và cặp tên riêng.
 - Mục "Những gì phải giữ" thêm quy tắc riêng cho tiếng Việt: không đổi "không" thành "chưa", "tùy thuộc" thành "sau khi", hay "lũy kế" thành "từ đầu năm".
 - Mẫu 22 xử lý lời rào "thông cáo không nêu..." lặp lại ở mọi đoạn trong tin bài.
-- Giữ nguyên xưng hô, từ địa phương và trợ từ cuối câu.
+- Giữ nguyên xưng hô, từ địa phương, trợ từ cuối câu và các từ nhỏ mang nghĩa như "vẫn", "chỉ", "mới".
 - Danh sách từ và ví dụ là chuyển thể, chưa có nghiên cứu đối chứng trên tiếng Việt. Góp ý từ người đọc bản ngữ rất được hoan nghênh.
+
+## Ghi công
+
+Cấu trúc và phần lớn các mẫu đến từ [blader/humanizer](https://github.com/blader/humanizer). Từ bản 2.1.0, một số ý về văn dịch, khoảng giả, đổi tên gọi và giọng mạng xã hội học từ [longhang2004/vietnamese-humanizer](https://github.com/longhang2004/vietnamese-humanizer) (MIT), viết lại bằng lời và ví dụ riêng.
 
 ## Giấy phép
 
