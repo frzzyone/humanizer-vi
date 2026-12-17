@@ -7,7 +7,7 @@ description: |
   phóng đại ý nghĩa, giọng quảng cáo, từ sáo của AI, nhãn in đậm, hoặc câu thừa.
 license: MIT
 metadata:
-  version: "2.1.0"
+  version: "2.1.1"
   upstream: "blader/humanizer 5.0.0"
 ---
 
@@ -32,6 +32,7 @@ Các quy tắc này được ưu tiên hơn mọi mẫu bên dưới.
 - Giữ đúng từ chỉ mức chắc chắn và điều kiện: *không/chưa*, *đã/sẽ/dự kiến*, *có thể/phải*, *nếu/tùy thuộc/sau khi*, *khoảng/tối đa/hơn/từ*. "Thông cáo không nêu" không được thành "chưa nêu", vì "chưa" hứa hẹn sẽ nêu. "Tùy thuộc phê duyệt" không được thành "sau khi được phê duyệt", vì câu sau coi việc phê duyệt là chắc chắn.
 - Không đổi một từ sang từ gần nghĩa có phạm vi khác: *lũy kế* khác *từ đầu năm*, *bán* khác *bàn giao*, *nằm trong danh sách* khác *là những*, *X tự công bố* khác *X cho biết*.
 - Giữ các từ nhỏ mang nghĩa: *vẫn*, *chỉ*, *mới*, *lại*, *cũng*, *còn*, *đã*. "Chỉ còn 3 suất" khác "còn 3 suất"; "mới giao 200 xe" khác "giao 200 xe". Câu gọn hơn mà mất các từ này là câu sai.
+- Giữ lời rào cho biết một con số đo cái gì hoặc không đo cái gì: theo chu trình thử hay đo thực tế, ai đo và ai chưa đo, công suất thiết kế hay sản lượng, mục tiêu hay kết quả, tổng hay một phần, giải của một hạng mục hay của cả cuộc thi. Được rút ngắn và gộp vào câu chứa con số, nhưng vế "không phải Y" phải còn trong bài. Người đọc lướt không tự suy ra vế đó từ một thuật ngữ như "công suất thiết kế" hay tên một chuẩn thử.
 - Giữ nguồn của nhận định ("theo X", "X cho biết"). Nếu gộp câu, nguồn vẫn phải bao trùm đúng những nhận định nó bao trùm trước đó.
 - Giữ yêu cầu, hạn chót, ngoại lệ và mọi thứ người đọc cần để hành động.
 - Giữ nguyên kết luận của người viết và độ mạnh của nó. Muốn phản biện thì để dành cho phần nhận xét hoặc kiểm chứng.
@@ -81,7 +82,7 @@ Xác định chỗ nào nghe sai trước khi sửa. Có khi chỉ cần đổi 
 1. **Đọc hết bài.** Tìm ý chính. Tìm các đoạn làm cùng một động tác theo cùng một thứ tự, dù dùng chữ khác nhau: mỗi đoạn mở bằng "Theo X", nêu số, rồi kết bằng một câu rào "Đây chưa phải...". Để ý cả điều còn thiếu lẫn điều đang cản đường.
 2. **Viết lại những đoạn có vấn đề.** Được gộp, tách hoặc đổi thứ tự câu và đoạn. Nếu một đoạn cần chi tiết cụ thể, được thêm một sự kiện bạn biết chắc là đúng, kể cả khi bản nháp không nhắc. Thiếu chi tiết hữu ích thì viết đơn giản hơn hoặc hỏi.
 3. **Đọc to bản viết lại.** Người viết này có nói vậy với người đọc này không? Rà chính bản viết lại theo các mẫu bên dưới. Nếu bạn biến một câu bình thường thành chuỗi kịch tính, ghép nó lại. Nếu chỗ sửa làm mất giọng người viết, trả lại cách nói cũ.
-4. **So bản cuối với bản gốc.** Đối chiếu từng ký tự của trích dẫn. Đọc kết luận cạnh bản gốc. Đối chiếu từng con số, đơn vị, mốc thời gian, nguồn và từ chỉ mức chắc chắn theo mục "Những gì phải giữ". Trả lại thông tin bị mất khi gọn danh sách (§6), rào đón (§9) hay nhãn (§19).
+4. **So bản cuối với bản gốc.** Đối chiếu từng ký tự của trích dẫn. Đọc kết luận cạnh bản gốc. Đối chiếu từng con số, đơn vị, mốc thời gian, nguồn và từ chỉ mức chắc chắn theo mục "Những gì phải giữ". Tìm mọi câu có "không phải", "chưa phải", "khác với" trong bản gốc; nếu câu đó giải thích một con số, chỉ ra chỗ nó còn nằm trong bản cuối, không thấy thì trả lại. Trả lại thông tin bị mất khi gọn danh sách (§6), rào đón (§9) hay nhãn (§19).
 
 ### Trả về gì
 
@@ -117,7 +118,7 @@ Bỏ vế phủ định khi nó dựng lên một quan điểm không ai nói. G
 
 ### 2. Câu chốt một dòng và mảnh câu kịch tính
 
-Cắt câu phán xét lặp lại cả đoạn. Kiểu kết thường gặp: "Đó mới là điều quan trọng.", "Hãy ngẫm mà xem.", "Điều này cho thấy...", câu tổng kết mở bằng "Tóm lại", "Nhìn chung", "Có thể nói". Trong tin bài, để ý câu rào cuối đoạn theo khuôn "Đây là X, chưa phải Y" lặp lại ở gần như mọi đoạn.
+Cắt câu phán xét lặp lại cả đoạn. Kiểu kết thường gặp: "Đó mới là điều quan trọng.", "Hãy ngẫm mà xem.", "Điều này cho thấy...", câu tổng kết mở bằng "Tóm lại", "Nhìn chung", "Có thể nói". Trong tin bài, câu rào cuối đoạn theo khuôn "Đây là X, chưa phải Y" lặp lại ở gần như mọi đoạn là lỗi về nhịp, không phải về nội dung: đổi chỗ đặt, gộp vào câu chứa con số, đừng xóa lời rào (xem "Những gì phải giữ" và §22).
 
 Để ý một sự việc bị kéo dài thành chuỗi câu cụt rồi một câu "chốt". Nếu các mảnh chỉ đếm số lần, gộp con số vào hành động. Giữ nhịp đã có của người viết khi bối cảnh hay văn mẫu cần.
 
@@ -395,7 +396,7 @@ Bỏ lời chào, lời khen, lời mời và lời kết của trợ lý trong 
 
 ### 22. Giới hạn hiểu biết, đoán mò và lời rào nguồn lặp lại
 
-Bỏ lời bình về giới hạn dữ liệu huấn luyện hay việc tìm kiếm của mô hình. Giữ mốc "tính đến", khoảng trống trong hồ sơ hay giới hạn của nguồn khi nó ảnh hưởng tới cách người đọc hiểu: số liệu theo chu trình thử chứ không đo thực tế, con số là mục tiêu chứ chưa đạt, hai con số đứng gần nhau nhưng đo hai thứ khác nhau. Chỉ bỏ lời rào kiểu này khi câu ngay cạnh đã nói đúng điều đó. Thiếu thông tin về một người không nói lên gì về động cơ của họ.
+Bỏ lời bình về giới hạn dữ liệu huấn luyện hay việc tìm kiếm của mô hình. Giữ mốc "tính đến", khoảng trống trong hồ sơ hay giới hạn của nguồn khi nó ảnh hưởng tới cách người đọc hiểu: số liệu theo chu trình thử chứ không đo thực tế, con số là mục tiêu chứ chưa đạt, hai con số đứng gần nhau nhưng đo hai thứ khác nhau. Với lời rào về con số, chỉ bỏ khi một câu khác trong bài đã nói rõ cả vế "không phải Y"; nếu không thì gộp cho gọn. Thiếu thông tin về một người không nói lên gì về động cơ của họ.
 
 Khi lời rào "thông cáo không nêu..." xuất hiện ở gần như mọi đoạn, giữ lời rào nằm ngay cạnh con số nó làm thay đổi cách hiểu, và gom các điểm còn lại thành một câu ngắn ở cuối bài. Câu gom chỉ liệt kê những thứ còn thiếu, nêu "thông cáo" một lần; nếu danh sách dài, tách theo nhóm "không nêu" và "chưa nêu". Giữ nguyên "không" hay "chưa" như bản gốc (xem "Những gì phải giữ").
 
@@ -406,6 +407,12 @@ Khi lời rào "thông cáo không nêu..." xuất hiện ở gần như mọi �
 > Các nguồn không nói gì về thời thơ ấu của bà.
 
 Bỏ câu nếu khoảng trống đó không liên quan.
+
+**Trước (rào về con số)**
+> Máy giặt dùng 45 lít nước mỗi mẻ theo chế độ tiết kiệm. Đây là số liệu phòng thử nghiệm của hãng, không phải kết quả chúng tôi tự đo.
+
+**Sau**
+> Máy giặt dùng 45 lít nước mỗi mẻ theo chế độ tiết kiệm; đây là số liệu phòng thử nghiệm của hãng, chúng tôi không tự đo.
 
 **Trước (rào nguồn lặp lại)**
 > Gói bảo hiểm có ba mức khấu trừ 5, 10 và 20 triệu đồng. Thông cáo không nêu phí từng gói.
